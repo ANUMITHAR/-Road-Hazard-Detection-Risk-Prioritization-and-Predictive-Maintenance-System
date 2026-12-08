@@ -56,45 +56,9 @@ By analyzing historical hazard records and recurring road damage, the system aim
 
 | Name | Roll Number | Role |
 |---|---|---|
-| [Team Member 1] | [Roll Number] | Team Lead and Project Integration |
-| [Team Member 2] | [Roll Number] | IoT and Hardware Development |
-| [Team Member 3] | [Roll Number] | AI Model and Computer Vision |
-| [Team Member 4] | [Roll Number] | Backend, Database and Frontend |
-
-## How to Run
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/USERNAME/IoT-SmartRoad.git
-   ```
-
-2. Navigate to the project directory:
-
-   ```bash
-   cd IoT-SmartRoad
-   ```
-
-3. Install the required dependencies:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. Configure the database and environment variables.
-
-5. Connect and configure the IoT camera and GPS hardware.
-
-6. Start the backend application:
-
-   ```bash
-   python app.py
-   ```
-
-7. Open the application in your browser:
-
-   ```text
-   http://127.0.0.1:5000
-   ```
-
-**Note:** Detailed installation instructions, hardware configuration and execution steps will be updated as the project implementation progresses.
+| ANUMITHA R| [7376241CS122] | Team Lead and Project Integration |
+| KAVIYARASU K | [7376252IT218] | Project Research, Documentation and Presentation|
+| MOHAMED SABI S | [7376251EC228] | IoT and Hardware Development |
+| BHARATHI KANNAN B M | [7376252IT126] | AI Model and Computer Vision |
+|HASIKA V | 7376251CS214 | Backend, Database and Frontend |
+| ARTHI P | [7376241CS127] | Testing, Project Development and Support |
